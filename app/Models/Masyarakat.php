@@ -10,7 +10,7 @@ class Masyarakat extends Model
     use HasFactory;
     protected $table = 'masyarakats';
 
-    
+
     protected $fillable = [
         'nomor_kk',
         'nomor_ktp',
@@ -18,4 +18,9 @@ class Masyarakat extends Model
         'alamat',
         'jenis_kelamin',
     ];
+
+    public function pengaduans()
+    {
+        return $this->hasMany(Pengaduan::class, 'masyarakat_id');
+    }
 }

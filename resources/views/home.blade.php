@@ -5,7 +5,7 @@
 
     {{-- Welcome Section --}}
     <div class="text-center mb-5 mt-3">
-        <h2 class="fw-bold" style="color:#3b5bdb;">
+        <h2 class="fw-bold" style="color:#991b1b;">
             Selamat Datang, {{ Auth::user()->name }} 👋
         </h2>
         <p class="text-muted fs-5">Kelola data masyarakat dengan mudah dan cepat.</p>
